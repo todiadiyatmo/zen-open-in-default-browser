@@ -1,0 +1,9 @@
+# tmp-agent — hide agent files from client repo
+/tmp/
+/AGENTS.md
+/CLAUDE.md
+/docs/
+web-ext-artifacts/
+.DS_Store
+.env
+.amo-upload-uuid

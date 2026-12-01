@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Zen Open in Default Browser",
+  "version": "1.0.0",
+  "description": "Right-click a link, page or tab and open it in the system default browser.",
+  "permissions": ["menus", "nativeMessaging", "notifications", "tabs"],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "zen-open-in-default-browser@todiadiyatmo",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
